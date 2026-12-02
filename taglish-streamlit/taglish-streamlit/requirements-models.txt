@@ -1,0 +1,4 @@
+# Only needed to run fine-tuned Hugging Face models from the Upload page.
+-r requirements.txt
+torch
+transformers>=4.40
