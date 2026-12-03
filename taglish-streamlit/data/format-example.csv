@@ -1,6 +1,0 @@
-id,created_at,text,roberta_tagalog,xlm_roberta
-1,2026-07-03,"Solid ang plano ni Candidate A sa economy, sana ma-implement agad",positive,positive
-2,2026-07-04,"Same promises lang si Candidate A, wala namang concrete plan",negative,neutral
-3,2026-07-05,"Hindi maganda ang handling ni Candidate B sa budget",negative,negative
-4,2026-07-06,"Candidate C will join the debate on policy tonight",neutral,neutral
-5,2026-07-07,"Great job Candidate B on the audit",positive,positive
